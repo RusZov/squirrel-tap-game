@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Squirrel Tap Game",
+    "slug": "squirrel-tap-game",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#4CAF50"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.squirrel.tapgame"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#4CAF50"
+      },
+      "package": "com.squirrel.tapgame"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
